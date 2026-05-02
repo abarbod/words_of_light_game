@@ -1,0 +1,58 @@
+name: words_of_light_game
+description: كلمات النور (Words of Light) — Block Blast Arabic.
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Game engine
+  flame: ^1.34.0
+
+  # State management
+  flutter_riverpod: ^3.1.0
+  riverpod_annotation: ^4.0.0
+
+  # Routing
+  go_router: ^17.2.3
+
+  # Immutable models (codegen)
+  freezed_annotation: ^3.0.0
+  json_annotation: ^4.9.0
+
+  # Persistence + utils
+  shared_preferences: ^2.3.4
+  collection: ^1.19.0
+  intl: any
+
+  # UI
+  google_fonts: ^8.1.0
+  flutter_animate: ^4.5.2
+
+  # Audio
+  audioplayers: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  test: ^1.25.0
+  very_good_analysis: ^10.2.0
+
+  build_runner: ^2.4.13
+  riverpod_generator: ^4.0.0+1
+  riverpod_lint: ^3.1.0
+  custom_lint: ^0.8.1
+  freezed: ^3.0.0
+  json_serializable: ^6.9.0
+
+flutter:
+  uses-material-design: true
+

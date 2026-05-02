@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(brew install *)",
+      "Bash(dart pub *)",
+      "Bash(dart format *)",
+      "Bash(dart analyze *)",
+      "Bash(dart test *)",
+      "Bash(cp pubspec.yaml /tmp/pubspec.backup.yaml)",
+      "Bash(flutter create *)",
+      "Bash(flutter pub *)",
+      "Bash(flutter test *)",
+      "Bash(flutter analyze *)",
+      "Bash(dart run *)",
+      "Bash(sed -i '' 's/cell == false/!cell/g' test/board_logic_test.dart)",
+      "Bash(sed -i '' 's/c == false/!c/g' test/board_logic_test.dart)",
+      "Bash(sed -i '' \"s/duplicates another piece\\\\\\\\\\\\\\\\'s/duplicates another piece/g\" test/piece_model_test.dart)",
+      "Bash(flutter doctor *)",
+      "Bash(xcode-select -p)",
+      "Bash(flutter devices *)"
+    ]
+  }
+}
